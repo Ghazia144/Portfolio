@@ -1,0 +1,1378 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.sticky {
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+}
+
+nav {
+    white-space: nowrap;
+}
+
+nav a {
+    position: relative;
+    left: 575px;
+    padding-left: 75px;
+    color: white;
+    bottom: 15px;
+    display: inline-block;
+}
+
+button {
+    cursor: pointer;
+}
+
+.home {
+    background-image: url("https://t3.ftcdn.net/jpg/06/33/10/70/360_F_633107016_xHAgkS9dVg4z4L0rmSpYMUXKXYRrGpP1.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100% 100%;
+    height: 644px;
+    position: relative;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    max-width: 100vw;
+}
+
+.main {
+    overflow-x: hidden;
+}
+
+article {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+}
+
+article span {
+    grid-column-start: 1;
+    grid-column-end: 2;
+    padding-left: 180px;
+    display: grid;
+}
+
+article> :nth-child(1) {
+    padding-top: 165px;
+    font-size: xxx-large;
+    color: white;
+    font-weight: bold;
+    text-wrap: nowrap;
+}
+
+article> :nth-child(2) {
+    position: relative;
+    color: #7c3fbd;
+    bottom: 20px;
+    font-size: xxx-large;
+    font-weight: bold;
+    text-wrap: nowrap;
+    grid-row-start: 2;
+}
+
+article> :nth-child(3) {
+    grid-row-start: 2;
+    padding-top: 48px;
+    color: white;
+    font-size: 20px;
+    padding-left: 192px;
+}
+
+.nav {
+    width: 100vw;
+    height: 50px;
+    position: fixed;
+    background-color: #491a7c;
+    z-index: 1000;
+    top: 0;
+}
+
+header {
+    position: relative;
+    top: 7px;
+    font-size: large;
+    font-weight: bolder;
+    left: 20px;
+    width: 10%;
+    color: white;
+}
+
+figure img {
+    position: relative;
+    bottom: 695px;
+    left: 680px;
+    height: 500px;
+    width: 500px;
+}
+
+.btn1 {
+    left: 195px;
+    position: relative;
+    bottom: 733px;
+    padding: 7px;
+    width: 90px;
+    color: rgb(103, 6, 182);
+    background-color: black;
+    border-radius: 5px;
+    border: 2px solid rgb(103, 6, 182);
+}
+
+.btn2 {
+    left: 205px;
+    position: relative;
+    bottom: 733px;
+    padding: 7px;
+    width: 90px;
+    color: rgb(103, 6, 182);
+    background-color: black;
+    border-radius: 5px;
+    border: 2px solid rgb(103, 6, 182);
+}
+
+/* button:hover::before{
+    transition: .5s;
+} */
+button:hover {
+    background-color: #7220c9;
+    border: 3px solid rgb(113, 40, 173);
+    color: white;
+}
+
+.about {
+    background: #12063d;
+    background-position: center;
+    background-size: 100% 100%;
+    height: 644px;
+    position: relative;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.About {
+    position: relative;
+    left: 467px;
+    font-size: 60px;
+    bottom: 80px;
+    font-weight: bolder;
+    color: white;
+}
+
+.Me {
+    position: relative;
+    left: 480px;
+    font-size: 60px;
+    bottom: 80px;
+    font-weight: bolder;
+    color: #7c3fbd;
+}
+
+.dev {
+    color: #7c3fbd;
+    width: 65%;
+    font-size: 50px;
+    font-weight: bolder;
+    position: relative;
+    left: 440px;
+    top: 145px;
+}
+
+.lorem {
+    color: white;
+    position: relative;
+    left: 330px;
+    grid-template-columns: 1fr 1fr;
+    display: grid;
+    top: 152px;
+    font-size: 16px;
+    text-wrap: wrap;
+}
+
+.circle {
+    width: 160px;
+    border: 2px solid #7c3fbd;
+    height: 190px;
+    border-radius: 50%;
+    top: 152px;
+    position: relative;
+    left: 270px;
+}
+
+.menu {
+    width: 50%;
+}
+
+nav {
+    width: 50%;
+}
+
+.read {
+    border-radius: 11px;
+    left: 557px;
+    position: relative;
+    font-size: 17px;
+    top: 159px;
+    height: 32px;
+    width: 111px;
+    border: 3px solid #13043b;
+    color: white;
+    background-color: #7c3fbd;
+}
+
+.read:hover {
+    color: white;
+    background-color: black;
+    border: 2px solid white;
+}
+
+.yt {
+    width: 100px;
+    height: 100px;
+    position: relative;
+    bottom: 200px;
+}
+
+.education {
+    background-position: center;
+    background-size: 100% 100%;
+    height: 644px;
+    position: relative;
+    width: 100%;
+    box-sizing: border-box;
+    background: #0b0327;
+}
+
+.my {
+    position: relative;
+    left: 467px;
+    font-size: 60px;
+    top: 50px;
+    font-weight: bolder;
+    color: white;
+
+}
+
+.journey {
+    position: relative;
+    left: 480px;
+    font-size: 60px;
+    top: 50px;
+    font-weight: bolder;
+    color: #7c3fbd;
+}
+
+.edu {
+    color: white;
+    font-weight: lighter;
+    position: relative;
+    top: 100px;
+    right: 223px;
+}
+
+.edu h3 {
+    padding-left: 372px;
+    top: 391px;
+    right: 17px;
+    position: relative;
+}
+
+.edu span {
+    color: white;
+    font-size: 12px;
+    font-weight: 300;
+    display: flex;
+    position: relative;
+
+    left: 354px;
+    flex-wrap: wrap;
+    width: 437px;
+    border-radius: 6px;
+    padding: 16px;
+    padding-top: 25px;
+}
+
+.box {
+    border: 2px solid #7c3fbd;
+}
+
+.box2 {
+    top: 10px;
+}
+
+.box3 {
+    top: 20px;
+}
+
+.student {
+    position: relative;
+    font-weight: 600;
+    bottom: 8px;
+    font-size: 18px;
+}
+
+.exp {
+    color: white;
+    font-weight: lighter;
+    position: relative;
+    left: 670px;
+    /* bottom: 320px; */
+}
+
+.exp h3 {
+    position: relative;
+    top: -443px;
+    left: 153px;
+    font-size: 19px;
+}
+
+/* .head-edu{
+    position: relative;
+    top: 10px;
+} */
+.flex {
+    bottom: 427px;
+    left: 31px;
+    width: 97%;
+    position: relative;
+}
+
+.exp span {
+    color: white;
+    font-size: 12px;
+    font-weight: 300;
+    display: flex;
+    position: relative;
+    border: 2px solid #7c3fbd;
+    flex-wrap: wrap;
+    width: 437px;
+    border-radius: 6px;
+    padding: 16px;
+    padding-top: 25px;
+}
+
+.three-box2 {
+    position: relative;
+    bottom: 851px;
+    left: 170px;
+}
+
+.developer {
+    position: relative;
+    font-weight: 600;
+    bottom: 8px;
+    font-size: 18px;
+}
+
+.box4 {
+    top: 17px;
+}
+
+.box5 {
+    top: 27px;
+}
+
+.box6 {
+    top: 37px;
+}
+
+.round {
+    width: 15px;
+    height: 15px;
+    background-color: #7c3fbd;
+    border: #7c3fbd;
+    border-radius: 50%;
+}
+
+.line {
+    width: 2px;
+    height: 114px;
+    background-color: #7c3fbd;
+    position: relative;
+    left: 6px;
+}
+
+.pattern {
+    position: relative;
+    right: 10px;
+}
+
+.pattern1 {
+    left: 330px;
+    top: 403px;
+    width: 92%;
+}
+
+.pattern2 {
+    left: 500px;
+    bottom: 444px;
+}
+
+.disc {
+    width: 15px;
+    height: 15px;
+    background-color: #7c3fbd;
+    border: #7c3fbd;
+    border-radius: 50%;
+    top: 14px;
+    position: relative;
+}
+
+.row {
+    left: 6px;
+    width: 2px;
+    height: 114px;
+    background-color: #7c3fbd;
+    position: relative;
+    top: 14px;
+}
+
+.skills {
+    background: #12063d;
+    background-position: center;
+    background-size: 100% 100%;
+    height: 644px;
+    position: relative;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.skill {
+    position: relative;
+    left: 480px;
+    font-size: 60px;
+    top: 50px;
+    font-weight: bolder;
+    color: #7c3fbd;
+}
+
+.codingskills {
+    color: white;
+    font-weight: bold;
+    position: relative;
+    top: 132px;
+    right: 160px;
+    font-size: 20px;
+}
+
+.professional {
+    color: white;
+    font-weight: bold;
+    position: relative;
+    left: 670px;
+    bottom: 245px;
+    font-size: 20px;
+}
+
+.rec span {
+    font-size: 16px;
+    font-weight: normal;
+
+}
+
+.rec {
+    border: 2px solid #7c3fbd;
+    width: 400px;
+    border-radius: 4px;
+    height: 200px;
+    padding: 63px;
+    height: 200px;
+}
+
+.sk1 {
+    position: relative;
+    left: 263px;
+}
+
+.sk2 {
+    position: relative;
+    top: 16px;
+}
+
+.bar {
+    height: 10px;
+    border: 2px solid #7c3fbd;
+    border-radius: 5px;
+    position: relative;
+    top: 10px;
+}
+
+.eighty {
+    width: 320px;
+    background-color: #7c3fbd;
+    border: #7c3fbd;
+    height: 6px;
+    position: relative;
+    left: 2px;
+    top: 2px;
+}
+
+.seventy {
+    width: 280px;
+    background-color: #7c3fbd;
+    border: #7c3fbd;
+    height: 6px;
+    position: relative;
+    left: 2px;
+    top: 2px;
+}
+
+.fourty {
+    width: 160px;
+    background-color: #7c3fbd;
+    border: #7c3fbd;
+    height: 6px;
+    position: relative;
+    left: 2px;
+    top: 2px;
+}
+
+.ninety {
+    width: 360px;
+    background-color: #7c3fbd;
+    border: #7c3fbd;
+    height: 6px;
+    position: relative;
+    left: 2px;
+    top: 2px;
+}
+
+.fifty {
+    width: 200px;
+    background-color: #7c3fbd;
+    border: #7c3fbd;
+    height: 6px;
+    position: relative;
+    left: 2px;
+    top: 2px;
+}
+
+.html {
+    right: 20px;
+    position: relative;
+    bottom: 40px;
+}
+
+.css {
+    position: relative;
+    right: 20px;
+    top: 20px;
+}
+
+.js {
+    position: relative;
+    right: 20px;
+    top: 75px;
+}
+
+.ft {
+    right: 20px;
+    position: relative;
+    bottom: 40px;
+}
+
+.bk {
+    position: relative;
+    right: 20px;
+    top: 20px;
+}
+
+.word {
+    position: relative;
+    right: 20px;
+    top: 75px;
+}
+
+.per80 {
+    position: relative;
+    left: 310px;
+}
+
+.per70 {
+    position: relative;
+    left: 316px;
+}
+
+.per40 {
+    position: relative;
+    left: 264px;
+}
+
+.per90 {
+    position: relative;
+    left: 175px;
+}
+
+.per0 {
+    position: relative;
+    left: 180px;
+}
+
+.per50 {
+    position: relative;
+    left: 160px;
+}
+
+.contact {
+    background-position: center;
+    background-size: 100% 100%;
+    height: 644px;
+    position: relative;
+    width: 100%;
+    box-sizing: border-box;
+    background: #0b0327;
+}
+
+.cont {
+    position: relative;
+    left: 467px;
+    font-size: 60px;
+    top: 50px;
+    font-weight: bolder;
+    color: white;
+
+}
+
+.me {
+    position: relative;
+    left: 480px;
+    font-size: 60px;
+    top: 50px;
+    font-weight: bolder;
+    color: #7c3fbd;
+}
+
+.contact form {
+    text-align: center;
+}
+
+.contact form .input-box {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.contact form .input-box .input-field {
+    position: relative;
+    margin: 5px;
+    left: 347px;
+    width: 282px;
+    top: 65px;
+}
+
+.contact form .input-box .input-field input,
+.contact form .textarea-field textarea {
+    font-size: 22px;
+    color: white;
+    background: transparent;
+    border-radius: 5px;
+    border: 2px solid #7c3fbd;
+    padding: 5px;
+}
+
+.contact form .textarea-field textarea {
+    position: relative;
+    top: 73px;
+    height: 200px;
+    right: 48px;
+}
+
+.sub-btn {
+    left: 600px;
+    border-radius: 11px;
+    position: relative;
+    font-size: 17px;
+    top: 100px;
+    border: 3px solid #13043b;
+    color: white;
+    background-color: #7c3fbd;
+    padding: 4px 15px 4px 15px;
+}
+
+.logo1 {
+    position: absolute;
+    border: 2px solid #7c3fbd;
+    border-radius: 50%;
+    height: 45px;
+    left: 593px;
+    width: 45px;
+    bottom: 32px;
+    background: transparent;
+}
+
+.insta {
+    width: 27px;
+    position: relative;
+    height: 27px;
+    top: 129px;
+    left: 604px;
+}
+
+.fb {
+    width: 27px;
+    position: relative;
+    height: 27px;
+    top: 130px;
+    left: 630px;
+}
+
+.logo2 {
+    position: absolute;
+    border: 2px solid #7c3fbd;
+    border-radius: 50%;
+    height: 45px;
+    left: 650px;
+    width: 45px;
+    bottom: 32px;
+    background: transparent;
+}
+
+.hover:hover {
+    background-color: #d2d1d328;
+}
+
+.nav a:hover {
+    color: #af9ad9;
+    cursor: pointer;
+}
+
+.menu img {
+    color: transparent;
+    width: 20px;
+}
+
+.tri {
+    width: 50%;
+}
+
+.close {
+    display: none;
+}
+
+.hidden {
+    display: none;
+}
+
+.tri p {
+    color: transparent;
+    width: 50%;
+}
+
+@media screen and (max-width:1248px) {
+    nav a {
+        font-size: 13px;
+        padding-left: 35px;
+    }
+
+    main {
+        position: relative;
+        right: 112px;
+    }
+
+    main img {
+        width: 350px;
+        height: 350px;
+    }
+
+    .home button {
+        position: relative;
+        bottom: 588px;
+        left: 83px;
+    }
+   .About{
+    position: relative;
+    left: 40%;
+   }
+   .Me{
+    position: relative;
+    left: 41%;
+   }
+   #about img{
+    position: relative;
+    left: 22vw;
+   }
+   .dev{
+    position: relative;
+    left: 37%;
+   }
+   .lorem{
+    position: relative;
+    left: 30%;
+    width: 110%;
+   }
+   #about button{
+    position: relative;
+    left: 51%;
+   }
+}
+
+@media screen and (max-width:1000px) {
+    .home {
+        height: 512px;
+    }
+
+    nav a {
+        font-size: 13px;
+        padding-left: 23px;
+        left: 290px;
+    }
+
+    main {
+        position: relative;
+        right: 150px;
+        bottom: 30px;
+    }
+
+    main img {
+        width: 301px;
+        height: 300px;
+        left: 510px;
+        bottom: 518px;
+    }
+
+    article> :nth-child(1) {
+        font-size: 35px;
+    }
+
+    article> :nth-child(2) {
+        font-size: 29px;
+        bottom: 3px;
+    }
+
+    article> :nth-child(3) {
+        font-size: 11px;
+        top: 9px;
+    }
+
+    .home button {
+        bottom: 600px;
+        left: 43px;
+    }
+    .About{
+        position: relative;
+        left: 27%;
+        bottom: 32px;
+       }
+       .Me{
+        position: relative;
+        left: 30%;
+        bottom: 32px;
+       }
+       #about img{
+        position: relative;
+        width: 137px;
+        height: 137px;
+        left: 8vw;
+       }
+       .dev{
+        position: relative;
+        left: 26%;
+        font-size: 45px;
+       }
+       .lorem{
+        position: relative;
+        left: 23%;
+        width: 121%;
+       }
+       #about button{
+        position: relative;
+        left: 41%;
+       }
+}
+
+@media screen and (max-width:655px) {
+    figure img {
+        min-width: 412px;
+        min-height: 412px;
+        display: block;
+        position: relative;
+        left: 37vw;
+        bottom: 275px;
+    }
+
+    .menu img {
+        position: relative;
+        filter: invert(1);
+        display: block;
+        bottom: 17px;
+        left: 360%;
+        cursor: pointer;
+    }
+
+    .tri {
+        display: none;
+    }
+
+    .tri-clicked {
+        width: 56vw;
+        top: 0px;
+        right: 0;
+        position: fixed;
+        display: block;
+        background-color: #491a7c;
+    }
+
+    .close {
+        left: clamp(220px, 88vw, 500px);
+        position: fixed;
+        display: block;
+        cursor: pointer;
+        top: 10%;
+    }
+
+    .tri p {
+        color: white;
+        /* border: 1px solid #af9ad9; */
+        padding: 3%;
+        width: 263px;
+        margin: 7px;
+        padding-left: 13%;
+        font-size: 17px;
+    }
+     .partition{
+        width: 363px;
+        height: 2px;
+        background-color: #330c5e;
+     }
+    .tri p:hover {
+        color: #7220c9;
+        cursor: pointer;
+    }
+
+    .home button {
+        left: 34vw;
+        bottom: 305px;
+        font-size: 15px;
+        width: 97px;
+        padding: 5px;
+        height: 37px;
+    }
+
+    .nav {
+        height: 66px;
+    }
+
+    nav a {
+        display: none;
+    }
+
+    header {
+        padding-top: 13px;
+    }
+
+    article> :nth-child(1) {
+        position: relative;
+        left: clamp(44px, 15vw, 206px);
+    }
+
+
+    article> :nth-child(2) {
+        font-size: 40px;
+        font-size: 2.3em;
+        left: clamp(35px, 12vw, 150px);
+        top: 3px;
+    }
+
+    article> :nth-child(3) {
+        font-size: 14px;
+        min-width: 73vw;
+        left: clamp(44px, 9vw, 150px);
+        top: 11%;
+        position: relative;
+    }
+
+    .home,
+    .about,
+    .skills,
+    .education,
+    .contact {
+        height: 857px;
+    }
+    .dev{
+        position: relative;
+        left: 26%;
+        font-size: 50px;
+        top: 167px;
+    }
+    .lorem{
+        top: 186px;
+        font-size: 18px;
+        width: 125%;
+    }
+    #about img{
+     position: relative;
+     left: -8vw;
+     height: 200px;
+     width: 200px;
+     top: 180px;
+    }
+    #about button{
+        top: 244px;
+        position: relative;
+        font-size: 20px;
+        width: 140px;
+        height: 38px;
+    }
+
+}
+@media screen and (max-width: 405px){
+    .close{
+        left: clamp(60px, 90vw, 230px);
+        position: fixed;
+    }
+    .lorem{
+        width: 125%;
+    }
+}
+/* @media screen and (max-width: 485px) {
+    nav a {
+        position: relative;
+        left: 342px;
+        padding: 23px;
+    }
+
+    header {
+        position: relative;
+
+    }
+
+    .ftext {
+        position: relative;
+        right: 70px;
+    }
+
+    .stext {
+        right: 70px;
+    }
+
+    .ttext {
+        right: 70px;
+    }
+
+    .btn1,
+    .btn2 {
+        position: relative;
+        bottom: 614px;
+    }
+
+    figure img {
+        width: 500px;
+        height: 500px;
+        position: relative;
+    }
+
+    .my {
+        left: 260px;
+    }
+
+    .journey {
+        left: 270px;
+    }
+
+    .edu,
+    .exp {
+        left: 150px;
+        bottom: 395px;
+    }
+
+    .edu span {
+        width: 270px;
+        left: 380px;
+    }
+
+    .exp span {
+        width: 270px;
+        bottom: 200px;
+    }
+
+    .line {
+        left: 30px;
+    }
+
+    .s {
+        left: 24px;
+        position: relative;
+    }
+
+    .row,
+    .line {
+        height: 150px
+    }
+
+    .skill {
+        left: 275px;
+    }
+
+    .skill {
+
+        left: 275px;
+
+    }
+
+    .codingskills {
+        right: 210px
+    }
+
+    .rec {
+
+        width: 270px;
+
+    }
+
+    .professional {
+
+        left: 520px;
+
+    }
+
+    .eighty {
+        width: 210px;
+    }
+
+    .seventy {
+        width: 190px;
+    }
+
+    .fourty {
+        width: 105px;
+    }
+
+    .ninety {
+        width: 230px;
+    }
+
+    .fifty {
+        width: 120px;
+    }
+
+    .per80 {
+        left: 220px;
+    }
+
+    .per70 {
+        left: 230px;
+    }
+
+    .per40 {
+        left: 180px;
+    }
+
+    .per90 {
+        left: 100px;
+    }
+
+    .per0 {
+        left: 110px;
+    }
+
+    .per50 {
+        left: 90px;
+    }
+
+    .contact {
+        right: 200px;
+    }
+
+    .logo1,
+    .logo2 {
+        bottom: 245px;
+    }
+
+    .about span {
+        left: 300px;
+    }
+
+    .circle {
+        left: 77px;
+    }
+
+    .read {
+        left: 400px;
+    }
+
+    .dev {
+        left: 276px;
+    }
+
+    .lorem {
+        left: 180px;
+    }
+}
+
+@media screen and (max-width: 365px) {
+    figure img {
+        display: none;
+    }
+
+    .btn1,
+    .btn2 {
+        bottom: 150px;
+        left: 70px
+    }
+
+    .dev {
+        top: 257px;
+        left: 150px;
+    }
+
+    .lorem {
+        top: 250px;
+        left: 51px;
+    }
+
+    .read {
+        top: 280px;
+        left: 260px;
+    }
+
+    .my {
+        left: 180px;
+    }
+
+    .journey {
+        left: 190px;
+    }
+
+    .education {
+        height: 1500px;
+    }
+
+    .exp span {
+        top: 60px;
+        left: 40px;
+    }
+
+    .disc {
+        top: 50px;
+        left: 15px;
+
+    }
+
+    .row {
+        top: 50px;
+        left: 20px;
+    }
+
+    .exp {
+        padding: 26px;
+        bottom: 427px;
+    }
+
+    .edu {
+        top: 775px;
+        left: -186px;
+    }
+
+    .menu svg {
+        color: white;
+        position: relative;
+        left: 444px;
+        bottom: 121px;
+        display: block;
+        height: 200px;
+        width: 59px;
+    }
+
+    nav> :nth-child(1) {
+        display: none;
+    }
+
+    nav> :nth-child(2) {
+        display: none;
+    }
+
+    nav> :nth-child(3) {
+        display: none;
+    }
+
+    nav> :nth-child(4) {
+        display: none;
+    }
+
+    nav> :nth-child(5) {
+        display: none;
+    }
+
+    .menu-click {
+        display: block;
+    }
+
+    .menu-clicked {
+        color: white;
+        width: 900px;
+        height: 500px;
+        background-color: #491a7c;
+        display: block;
+        text-align: center;
+        line-height: 500px;
+    }
+
+    figure img {
+        display: none;
+    }
+
+    .btn1,
+    .btn2 {
+        bottom: 150px;
+        left: 122px;
+    }
+
+    .About {
+        top: 50px;
+        left: 165px;
+    }
+
+    .Me {
+        top: 50px;
+        left: 175px;
+    }
+
+    .circle {
+        left: 342px;
+        position: absolute;
+    }
+
+    .dev {
+        left: 232px;
+        position: relative;
+    }
+
+    .lorem {
+        top: 250px;
+        left: 141px;
+    }
+
+    .read {
+        top: 280px;
+        left: 370px;
+    }
+
+    .codingskills {
+        right: 140px;
+    }
+
+    .professional {
+        top: 179px;
+        left: 122px;
+    }
+
+    .skill {
+        left: 200px;
+    }
+
+    .skills {
+        height: 1066px;
+    }
+
+    .contact {
+        right: 268px;
+    }
+} */
